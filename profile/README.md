@@ -29,6 +29,7 @@ do it: `CGO_ENABLED=0`, so every one of them cross-compiles to wherever Go goes.
 | [`jpeg2000`](https://github.com/go-images/jpeg2000) | A JPEG 2000 **encoder and decoder**, where the standard library has neither: `Encode`, `Decode`, the 5/3 reversible and 9/7 irreversible wavelets, and rate–distortion layer allocation. A fork of [`ajroetker/go-jpeg2000`](https://github.com/ajroetker/go-jpeg2000), and the only fork here. |
 | [`psd`](https://github.com/go-images/psd) | Adobe Photoshop `.psd` and `.psb` composites, registered for `image.Decode` like any other format. |
 | [`heif`](https://github.com/go-images/heif) | HEIC and HEIF stills (`.heic`, `.heif`) in pure Go: the HEVC picture, its rotation, mirroring and cropping, and a grid of tiles. Alpha, HDR gain maps and image sequences are not read. |
+| [`ocr`](https://github.com/go-images/ocr) | Tesseract's LSTM text-line recogniser in pure Go: it reads a `.traineddata` model and returns the text of one line image. Page layout analysis, beam search and the dictionary are not ported yet. |
 
 ## Why `DecodePartial` is a different function and not a flag
 
